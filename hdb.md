@@ -1,3 +1,5 @@
+first i`m so sorry for my poor english.
+
 <br>
 We are from the the Hermes team. Hermes is a project base on lucene 3.5 and solr 3.5.<br>
 Hermes process 100 billions documents per day,2000 billions document for total days (two month). Nowadays our single cluster index size is over then 200Tb,total size is 600T. We use lucene to speed up the big data warehouse .to reduce the analysis response time, for example filter like this age=32 and keywords like 'lucene'  or do some thing like count ,sum,order by group by and so on.<br>
